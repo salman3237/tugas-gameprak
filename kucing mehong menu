@@ -1,0 +1,32 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class MenuController : MonoBehaviour
+{
+    public GameObject panelSettings;
+
+    // Tombol Start
+    public void StartGame()
+    {
+        SceneManager.LoadScene("GameScene"); // ganti nama scene kamu
+    }
+
+    // Tombol Settings
+    public void OpenSettings()
+    {
+        panelSettings.SetActive(true);
+    }
+
+    // Tombol Close Settings
+    public void CloseSettings()
+    {
+        panelSettings.SetActive(false);
+    }
+
+    // Tombol Exit
+    public void ExitGame()
+    {
+        Application.Quit();
+        Debug.Log("Keluar Game"); // biar kelihatan di editor
+    }
+}
